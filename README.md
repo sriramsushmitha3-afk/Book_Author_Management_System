@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Book_Author_Management_System
 =======
 # Book and Author Management System
@@ -136,4 +135,3 @@ Sushmitha Sriram
 ---
 
 This project is created for assignment and evaluation purposes.
->>>>>>> 349e1e5 (Book & Author Management System)
